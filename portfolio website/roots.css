@@ -1,0 +1,136 @@
+
+
+
+/* this code is for qwebsite logo */
+.logo {
+  position: relative;
+  height: 40px;
+  width: 40px;
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 0;
+  box-shadow: -2px 2px 2px black;
+
+  .logo1 {
+    position: relative;
+    height: 30%;
+    margin-left: .5rem;
+    /* temp color */
+    background-color: rgb(255, 123, 0);
+    z-index: 2;
+
+  }
+
+  .logo1:nth-child(1) {
+    width: 40%;
+    border-radius: 0px 50% 50% 0px;
+  }
+
+  .logo1:nth-child(2) {
+    width: 50%;
+    clip-path: polygon(0 -70%, 0 100%, 100% 100%);
+  }
+
+  .logo1:nth-child(3) {
+    position: absolute;
+    bottom: 18%;
+    right: 3%;
+    width: 12%;
+    height: 12%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+
+  }
+
+}
+
+.logo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+  z-index: 1;
+}
+
+
+
+@media ( max-width:600px){
+.nav-contents{
+  display: none;
+}
+
+.nav-logo{
+  display: block;
+}
+}
+
+/* below this points are css for animation with js */
+/* temp css */
+
+.focusUp{
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s ease;
+}
+.focusUp.show{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.focusUp:nth-child(2){
+  transition-delay: .5s;
+}
+
+.slidea{
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 1s ease;
+}
+.slidea.show{
+  opacity: 1;
+   transform: translateY(0);
+}
+
+.slideb{
+   opacity: 0;
+ transform: translateY(10px);
+  transition: 1s ease;
+  transition-delay: .2s;
+}
+.slideb.show{
+  opacity: 1;
+ transform: translateY(0);
+}
+
+.popout{
+  opacity: 0;
+  scale: .5;
+  transition: .5s ease;
+  transition-delay: .5s;
+}
+
+.popout.show{
+opacity: 1;
+scale: 1;
+}
+
+
+.slideup{
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 1s ease;
+  transition-delay: 1s;
+}
+
+.slideup.show{
+opacity: 1;
+ transform: translateY(0);
+}
+
